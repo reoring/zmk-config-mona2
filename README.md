@@ -24,14 +24,15 @@
 | 変換 | 変換 | レイヤー6 |
 | 無変換 | 無変換 | 左Shift |
 | Backspace | Backspace | 右Shift |
-| Enter | Enter | 右Super |
-| Delete | Delete | Bluetooth選択レイヤー |
+| Enter | Enter | 右Super（Macでは右Command） |
+| Delete | Delete | 右Super（Macでは右Command） |
 
 FCLICK中はJが左クリック、Kが中クリック、Lが右クリックです。
 変換を押しながらJでCtrl+J（SKKでかなモードへ）を送ります。A+'の同時押しでも同じです。
-Bluetooth選択レイヤーでは、左手上段の5キー(Q〜T)で接続先0〜4を選び、出力先をBluetoothに切り替えます。
+変換を押しながら左手上段の5キー(Q〜T)で接続先0〜4を選び、出力先をBluetoothに切り替えます。
 USBで接続中でも、選んだBluetooth接続先へ入力されます。
-USB接続先に戻すときは、Bluetooth選択レイヤーでYを押します。出力先の選択は電源を切っても保持されます。
+USB接続先に戻すときは、変換を押しながらYを押します。出力先の選択は電源を切っても保持されます。
+ゲームモード中は変換がGAME_NUMを開くため、接続先を選ぶときはゲームモードを切ります。
 右手（PCとつながる側）はBluetoothを1M PHYに固定しています（`CONFIG_BT_CTLR_PHY_2M=n`）。
 2M PHYでは、Intel製Bluetoothを積んだPC（linux-firmware 20260916）が2Mへ切り替えた直後にキーボードの電波を受け取れなくなり、
 約4秒で切断と再接続を繰り返しました。
@@ -72,7 +73,7 @@ MACレイヤーとは併用できます。
 
 通常時は800 CPI、SLOW中は入力を1/2にスケーリングします。
 FCLICK中はX/Y入力を横／縦ホイールへ変換し、1/16にスケーリングします。
-複数レイヤーが有効な場合の優先順位は、Bluetooth選択 > SLOW > FCLICKです。
+複数レイヤーが有効な場合の優先順位は、SLOW > FCLICKです。
 センサーは `force-awake` と `force-awake-4ms-mode` で省電力モードに入らず、4ms周期で読み取ります。
 透明ボールなど読み取りにくいボールでも、速い動きや動き出しを取りこぼしにくくするためです。
 その分、右手側の電池消費は増えます。
