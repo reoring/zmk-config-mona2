@@ -42,7 +42,7 @@ layers:
   - {t: INT MUHENKAN, h: LEFT SHIFT}
   - {t: BACKSPACE, h: RIGHT SHIFT}
   - {t: ENTER, h: RIGHT WIN}
-  - {t: DEL, h: RIGHT WIN}
+  - {t: DEL, h: Ctl+Alt+LGUI}
   NUM:
   - '1'
   - '2'
