@@ -183,10 +183,11 @@
             tapping-term-ms = <250>;
             quick-tap-ms = <0>;
         };
-        // Enter and Delete: tap the key, hold for the bound modifier. Enter
-        // holds Right Command; Delete holds HYPER (Control+Alt+Command), the
-        // workspace modifier of OmniWM on the Mac and Hyprland on Linux.
-        // Karabiner leaves this keyboard alone, so the firmware sends it.
+        // Enter and Delete: tap the key, hold for the bound modifier. The
+        // right thumb's Enter holds HYPER (Control+Alt+Command), the workspace
+        // modifier of OmniWM on the Mac and Hyprland on Linux, sent by the
+        // firmware because Karabiner leaves this keyboard alone. The corner
+        // Delete holds Right Command.
         ht_hold_modifier: ht_hold_modifier {
             compatible = "zmk,behavior-hold-tap";
             label = "HT_HOLD_MODIFIER";
@@ -223,7 +224,7 @@
 &ht_q_tab TAB Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P
 &ht_a_caps LEFT_CONTROL A  &kp S  &lt_slow 9 D  &lt_fclick 8 F  &kp G  &kp MINUS  &kp H  &kp J  &kp K  &kp L  &mt RIGHT_CONTROL SQT
 &kp Z  &kp X  &kp C  &kp V  &kp B  &kp COLON  &kp SEMICOLON  &kp N  &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt_henkan 6 INT_HENKAN  &lt 1 SPACE  &ht_muhenkan_shift LEFT_SHIFT INT_MUHENKAN  &ht_backspace_shift RIGHT_SHIFT BACKSPACE  &ht_hold_modifier RIGHT_WIN ENTER  &ht_hold_modifier HYPER DEL
+&kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt_henkan 6 INT_HENKAN  &lt 1 SPACE  &ht_muhenkan_shift LEFT_SHIFT INT_MUHENKAN  &ht_backspace_shift RIGHT_SHIFT BACKSPACE  &ht_hold_modifier HYPER ENTER  &ht_hold_modifier RIGHT_WIN DEL
             >;
 
             sensor-bindings = <&scroll_encoder>;

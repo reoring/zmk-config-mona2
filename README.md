@@ -24,8 +24,8 @@
 | 変換 | 変換 | レイヤー6 |
 | 無変換 | 無変換 | 左Shift |
 | Backspace | Backspace | 右Shift |
-| Enter | Enter | 右Super（Macでは右Command） |
-| Delete | Delete | Hyper（Ctrl+Alt+Super、MacではCtrl+Option+Command） |
+| Enter | Enter | Hyper（Ctrl+Alt+Super、MacではCtrl+Option+Command） |
+| Delete | Delete | 右Super（Macでは右Command） |
 
 FCLICK中はJが左クリック、Kが中クリック、Lが右クリックです。
 変換を押しながらJでCtrl+J（SKKでかなモードへ）を送ります。A+'の同時押しでも同じです。
