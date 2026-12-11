@@ -42,7 +42,7 @@ layers:
   - {t: INT MUHENKAN, h: LEFT SHIFT}
   - {t: BACKSPACE, h: RIGHT SHIFT}
   - {t: ENTER, h: RIGHT WIN}
-  - {t: DEL, h: BT_SELECT}
+  - {t: DEL, h: RIGHT WIN}
   NUM:
   - '1'
   - '2'
@@ -259,12 +259,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '6':
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&bt_sel_ble'
+  - '&bt_sel_ble 1'
+  - '&bt_sel_ble 2'
+  - '&bt_sel_ble 3'
+  - '&bt_sel_ble 4'
+  - OUT USB
   - {t: ▽, type: trans}
   - '-'
   - {t: ▽, type: trans}
@@ -430,50 +430,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  BT_SELECT:
-  - '&bt_sel_ble'
-  - '&bt_sel_ble 1'
-  - '&bt_sel_ble 2'
-  - '&bt_sel_ble 3'
-  - '&bt_sel_ble 4'
-  - OUT USB
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  '11':
+  '10':
   - Q
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -510,13 +467,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '12'
+  - '11'
   - SPACE
   - LEFT SHIFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  '12':
+  '11':
   - '1'
   - '2'
   - '3'
@@ -565,23 +522,23 @@ combos:
   l: [default, MAC]
 - p: [11, 12]
   k: TAB
-  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW, BT_SELECT]
+  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW]
 - p: [12, 13]
   k: Sft+TAB
-  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW, BT_SELECT]
+  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW]
 - p: [11, 10]
   k: INT MUHENKAN
-  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW, BT_SELECT]
+  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW]
 - p: [19, 20]
   k: '"'
-  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW, BT_SELECT]
+  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW]
 - p: [10, 20]
   k: Ctl+J
-  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW, BT_SELECT]
+  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW]
 - p: [23, 24]
   k: '='
-  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW, BT_SELECT]
+  l: [default, NUM, FUNCTION, ARROW, MOUSE, SCROLL, '6', MAC, FCLICK, SLOW]
 - p: [12, 18]
   k: {t: MAC, h: toggle}
 - p: [14, 17]
-  k: {t: '11', h: toggle}
+  k: {t: '10', h: toggle}
